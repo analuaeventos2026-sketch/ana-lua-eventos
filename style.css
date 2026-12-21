@@ -1,4 +1,6 @@
 
+/* CONFIGURAÇÕES GERAIS */
+
 * {
     margin: 0;
     padding: 0;
@@ -445,5 +447,3 @@ footer small {
         width: 55px;
         height: 55px;
     }
-
-}
