@@ -1,4 +1,6 @@
 
+/* CONFIGURAÇÕES GERAIS */
+
 * {
     margin: 0;
     padding: 0;
@@ -81,7 +83,6 @@ nav a:hover {
     display: flex;
     align-items: center;
     justify-content: center;
-
     text-align: center;
     padding: 40px 20px;
     color: white;
@@ -272,13 +273,17 @@ section h2 {
 .contatos {
     display: flex;
     justify-content: center;
+    align-items: stretch;
     flex-wrap: wrap;
     gap: 25px;
     margin-top: 35px;
 }
 
 .contato-link {
-    display: block;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
     width: 260px;
     padding: 28px 20px;
     border-radius: 10px;
@@ -287,10 +292,14 @@ section h2 {
     transition: 0.3s;
 }
 
-.contato-link span {
+/* LOGOS DO WHATSAPP E INSTAGRAM */
+
+.contato-link img {
     display: block;
-    font-size: 38px;
-    margin-bottom: 10px;
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
+    margin: 0 auto 10px;
 }
 
 .contato-link strong {
@@ -344,7 +353,7 @@ footer small {
     color: #d8b779;
 }
 
-/* WHATSAPP FLUTUANTE COM LOGO */
+/* BOTÃO FLUTUANTE DO WHATSAPP */
 
 .whatsapp-flutuante {
     position: fixed;
@@ -354,10 +363,10 @@ footer small {
     height: 58px;
     border-radius: 50%;
     background: #25d366;
-    text-decoration: none;
     display: flex;
     align-items: center;
     justify-content: center;
+    text-decoration: none;
     box-shadow: 0 4px 15px #00000030;
     z-index: 1000;
     transition: 0.3s;
@@ -365,8 +374,9 @@ footer small {
 
 .whatsapp-flutuante img {
     display: block;
-    width: 36px;
-    height: 36px;
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
     filter: brightness(0) invert(1);
 }
 
@@ -434,8 +444,8 @@ footer small {
     .whatsapp-flutuante {
         right: 15px;
         bottom: 15px;
+        width: 55px;
+        height: 55px;
     }
 
 }
-
-
