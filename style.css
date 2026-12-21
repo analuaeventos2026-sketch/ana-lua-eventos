@@ -1,0 +1,436 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #faf8f4;
+    color: #332a25;
+}
+
+/* CABEÇALHO */
+
+.cabecalho {
+    background: #211b19;
+    text-align: center;
+    padding: 20px;
+    border-bottom: 2px solid #c5a36a;
+}
+
+.logo {
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+.logo img {
+    display: block;
+    width: 170px;
+    height: 100px;
+    object-fit: contain;
+    margin: auto;
+}
+
+.subtitulo {
+    color: #d8b779;
+    font-size: 12px;
+    letter-spacing: 5px;
+    margin: 8px 0 25px;
+}
+
+/* MENU */
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #d8b779;
+}
+
+/* CAPA */
+
+.inicio {
+    min-height: 650px;
+
+    background:
+        linear-gradient(
+            rgba(0,0,0,0.45),
+            rgba(0,0,0,0.45)
+        ),
+        url("capa.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    padding: 40px 20px;
+    color: white;
+}
+
+.conteudo-inicio {
+    max-width: 850px;
+}
+
+.conteudo-inicio span {
+    color: #e0c18b;
+    letter-spacing: 4px;
+    font-size: 13px;
+}
+
+.conteudo-inicio h1 {
+    font-size: 48px;
+    margin: 25px 0;
+}
+
+.conteudo-inicio p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+/* BOTÕES */
+
+.botao {
+    display: inline-block;
+    background: #c5a36a;
+    color: #211b19;
+    padding: 17px 30px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border-radius: 4px;
+    transition: 0.3s;
+    margin-top: 20px;
+}
+
+.botao:hover {
+    background: #e5c995;
+    transform: translateY(-3px);
+}
+
+/* SEÇÕES */
+
+section:not(.inicio) {
+    padding: 85px 25px;
+    text-align: center;
+}
+
+.detalhe {
+    color: #b18c51;
+    font-size: 12px;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+section h2 {
+    font-size: 32px;
+    color: #987343;
+    margin: 20px 0;
+}
+
+.sobre p,
+.contato > p {
+    max-width: 750px;
+    margin: auto;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+/* EVENTOS */
+
+.eventos {
+    background: #f0ebe2;
+}
+
+.lista-eventos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin-top: 40px;
+}
+
+.cartao {
+    background: white;
+    width: 240px;
+    padding: 35px 20px;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px #00000010;
+    transition: 0.3s;
+}
+
+.cartao:hover {
+    transform: translateY(-7px);
+}
+
+.cartao span {
+    font-size: 35px;
+}
+
+.cartao h3 {
+    margin: 20px 0 12px;
+    color: #987343;
+}
+
+.cartao p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* GALERIA */
+
+.galeria {
+    background: #faf8f4;
+}
+
+.texto-galeria {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.fotos {
+    max-width: 1200px;
+    margin: 40px auto 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.fotos img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px #00000015;
+    transition: transform 0.3s;
+}
+
+.fotos img:hover {
+    transform: scale(1.02);
+}
+
+/* LOCALIZAÇÃO */
+
+.localizacao {
+    background: #f0ebe2;
+}
+
+.endereco {
+    margin: 30px auto;
+    line-height: 1.9;
+    font-size: 17px;
+}
+
+.endereco span {
+    font-size: 32px;
+}
+
+.endereco h3 {
+    color: #987343;
+    margin: 10px 0;
+}
+
+.mapa {
+    max-width: 950px;
+    margin: 30px auto;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px #00000015;
+}
+
+.mapa iframe {
+    display: block;
+}
+
+/* CONTATO */
+
+.contato {
+    background: #eee7dc;
+}
+
+.contatos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.contato-link {
+    display: block;
+    width: 260px;
+    padding: 28px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    line-height: 1.8;
+    transition: 0.3s;
+}
+
+.contato-link span {
+    display: block;
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.contato-link strong {
+    font-size: 15px;
+}
+
+.contato-link p {
+    font-size: 16px;
+    margin: 5px 0;
+}
+
+.contato-link small {
+    font-size: 12px;
+}
+
+.whatsapp {
+    background: #e4eee3;
+    color: #276b39;
+}
+
+.instagram {
+    background: #eee4e8;
+    color: #943d69;
+}
+
+.contato-link:hover {
+    transform: translateY(-5px);
+}
+
+/* RODAPÉ */
+
+footer {
+    background: #211b19;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    line-height: 2;
+}
+
+.logo-rodape {
+    width: 120px;
+    height: 75px;
+    object-fit: contain;
+}
+
+footer h3 {
+    color: #d8b779;
+}
+
+footer small {
+    color: #d8b779;
+}
+
+/* WHATSAPP FLUTUANTE */
+
+.whatsapp-flutuante {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background: #25d366;
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    font-weight: bold;
+    box-shadow: 0 4px 15px #00000030;
+    z-index: 1000;
+    transition: 0.3s;
+}
+
+.whatsapp-flutuante:hover {
+    transform: scale(1.1);
+}
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+
+    .logo img {
+        width: 140px;
+        height: 85px;
+    }
+
+    nav {
+        gap: 18px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .conteudo-inicio h1 {
+        font-size: 32px;
+    }
+
+    .conteudo-inicio p {
+        font-size: 16px;
+    }
+
+    .inicio {
+        min-height: 520px;
+    }
+
+    section:not(.inicio) {
+        padding: 60px 20px;
+    }
+
+    section h2 {
+        font-size: 26px;
+    }
+
+    .cartao {
+        width: 100%;
+    }
+
+    .fotos {
+        grid-template-columns: 1fr;
+    }
+
+    .fotos img {
+        height: 260px;
+    }
+
+    .mapa iframe {
+        height: 320px;
+    }
+
+    .contato-link {
+        width: 100%;
+    }
+
+    .whatsapp-flutuante {
+        right: 15px;
+        bottom: 15px;
+    }
+
+}
